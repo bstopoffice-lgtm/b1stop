@@ -1,0 +1,266 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>B1STOP - One Stop For What's Trending</title>
+<meta name="description" content="Discover trending products, funny videos, viral content and interesting news at B1STOP.">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #101010;
+    color: white;
+}
+
+header {
+    background: #000;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid #FFD700;
+}
+
+.logo {
+    font-size: 30px;
+    font-weight: 900;
+    color: #FFD700;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #FFD700;
+}
+
+.hero {
+    text-align: center;
+    padding: 90px 20px;
+    background: linear-gradient(135deg, #000, #292929);
+}
+
+.hero h1 {
+    font-size: 48px;
+    color: #FFD700;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    color: #ddd;
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 25px;
+    background: #FFD700;
+    color: #000;
+    padding: 14px 28px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+section {
+    padding: 60px 8%;
+}
+
+.section-title {
+    text-align: center;
+    color: #FFD700;
+    font-size: 30px;
+    margin-bottom: 35px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+}
+
+.card {
+    background: #202020;
+    padding: 30px;
+    border-radius: 12px;
+    border: 1px solid #444;
+    transition: 0.3s;
+}
+
+.card:hover {
+    border-color: #FFD700;
+    transform: translateY(-5px);
+}
+
+.card h3 {
+    color: #FFD700;
+    margin-bottom: 12px;
+}
+
+.card p {
+    color: #ccc;
+    line-height: 1.6;
+}
+
+.about {
+    text-align: center;
+    background: #191919;
+}
+
+.about p {
+    max-width: 650px;
+    margin: auto;
+    color: #ccc;
+    line-height: 1.8;
+}
+
+.social {
+    text-align: center;
+}
+
+footer {
+    background: #000;
+    text-align: center;
+    padding: 25px;
+    color: #aaa;
+    border-top: 2px solid #FFD700;
+}
+
+@media(max-width: 650px) {
+    header {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    nav a {
+        margin: 6px;
+        font-size: 13px;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .grid {
+        grid-template-columns: 1fr;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">B1STOP</div>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#categories">Explore</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <h1>ONE STOP FOR WHAT'S TRENDING!</h1>
+
+    <p>
+        Discover Trending Products, Funny Videos,
+        Latest News & Viral Content.
+        <br>
+        Discover • Explore • Enjoy
+    </p>
+
+    <a href="#categories" class="btn">EXPLORE NOW</a>
+</section>
+
+<section id="categories">
+    <h2 class="section-title">EXPLORE B1STOP</h2>
+
+    <div class="grid">
+
+        <div class="card">
+            <h3>🔥 Trending Products</h3>
+            <p>
+                Discover cool gadgets, useful products
+                and amazing shopping finds.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>😂 Funny Videos</h3>
+            <p>
+                Enjoy funny moments, memes,
+                comedy and entertainment.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>📰 Trending News</h3>
+            <p>
+                Explore interesting stories,
+                technology and trending updates.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>🚀 Viral Content</h3>
+            <p>
+                Discover viral videos and
+                popular internet trends.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<section class="about" id="about">
+    <h2 class="section-title">ABOUT B1STOP</h2>
+
+    <p>
+        Welcome to B1STOP! Your destination for
+        trending products, funny entertainment,
+        interesting news and viral content.
+
+        Our mission is simple:
+        One Stop For What's Trending!
+    </p>
+</section>
+
+<section class="social" id="contact">
+    <h2 class="section-title">FOLLOW B1STOP</h2>
+
+    <p>Don't miss our latest updates!</p>
+
+    <!-- CHANGE YOUR INSTAGRAM LINK BELOW -->
+    <a href="https://www.instagram.com/YOUR_USERNAME/"
+       target="_blank"
+       rel="noopener noreferrer"
+       class="btn">
+       FOLLOW ON INSTAGRAM
+    </a>
+
+    <p style="margin-top:25px;color:#aaa;">
+        Contact: YOUR_EMAIL@example.com
+    </p>
+</section>
+
+<footer>
+    <p>© 2026 B1STOP. All Rights Reserved.</p>
+    <p>Discover • Explore • Enjoy</p>
+</footer>
+
+</body>
+</html>
